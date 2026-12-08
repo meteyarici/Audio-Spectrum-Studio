@@ -1,0 +1,12 @@
+{
+  "name": "audio-spectrum-studio",
+  "version": "0.6.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
